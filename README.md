@@ -118,8 +118,8 @@ Tổng hợp sơ bộ từ [transcript P01 và P02](interview/2A202603552-transc
 | Giả thuyết | Đối chiếu sơ bộ |
 |---|---|
 | H1a | P01 nói dùng nhiều nơi (04:18); P02 dùng Notes cho trường hợp kể, đồng thời đối chiếu email. Có dấu hiệu ủng hộ ở P01, chưa đủ để khái quát. |
-| H1b | P01 gặp khó khi tìm ảnh; P02 tìm nhanh nhưng phải kiểm tra và cập nhật. Ủng hộ một phần, tùy người và công việc. |
-| H1c | Cả hai kể chi phí thời gian; P01 bắt đầu muộn nhưng nộp đúng hạn, P02 nói hậu quả không nghiêm trọng. Mức độ đáng kể chưa rõ. |
+| H1b | P01 gặp khó khi tìm ảnh; P02 tìm ghi chú trong dưới 10 giây nhưng phải kiểm tra và sửa lịch. Hai trải nghiệm cho thấy trở ngại ở các khâu khác nhau, chưa đủ để kết luận việc tìm lại nói chung là khó. |
+| H1c | P01 mất 5–7 phút tìm ảnh và chờ bạn xác nhận thêm khoảng 15 phút; bắt đầu muộn nhưng nộp đúng hạn. P02 tìm ghi chú dưới 10 giây, sau đó mất 10–15 phút kiểm tra và sửa lịch; báo thức cũ làm thức sớm khoảng một tiếng, nhưng P02 nói hậu quả không nghiêm trọng. Không gộp thời gian cập nhật của P02 thành chi phí tìm kiếm; mức độ đáng kể của vấn đề chưa rõ. |
 | H1d | Có dấu hiệu ủng hộ: P01 hỏi bạn cùng nhóm; P02 đối chiếu email và cập nhật thủ công. |
 | H2 | Có dấu hiệu ủng hộ ở việc tìm nhanh của P02 và một số lần của P01; cả hai cũng kể bất tiện. Chưa thể kết luận toàn bộ cách làm đã đủ tốt. |
 | H3 | Chưa rõ: transcript chưa cho thấy ưu tiên hoặc bắt đầu làm là vấn đề chính; P02 nêu vấn đề cập nhật thông tin liên quan. |
@@ -152,5 +152,7 @@ Nếu phỏng vấn lại: Tôi muốn chọn thêm một người có lịch d�
 - Mục đích đã thực hiện theo thông tin người dùng cung cấp: hỗ trợ phân tích hướng làm cá nhân, so sánh case, gợi ý Problem Hypothesis và Conversation Guide cho Case 5.
 - AI hỗ trợ tạo cấu trúc và mẫu tài liệu repo thông qua agent: Codex
 - AI hỗ trợ tổng hợp insight sơ bộ từ transcript P01 và P02 do tôi cung cấp.
-- Những điểm AI sai/hời hợt và tôi tự sửa: Việc tổng hợp thông tin từ transcript do tôi cung cấp có bị sai vài phần nên cần chỉnh sửa lại.
+- Whisper được dùng để chuyển giọng nói thành chữ cho transcript P01 và P02, theo thông tin trong file transcript.
+- Điểm AI tổng hợp chưa rõ: đối chiếu H1b/H1c trước đây gộp chi phí thời gian của hai người mà chưa nêu rõ P01 mất thời gian tìm ảnh và chờ xác nhận, còn P02 tìm nhanh nhưng mất thời gian kiểm tra, sửa lịch. Đã làm rõ sự phân biệt này trong README.
+- Việc tôi đã nghe lại, kiểm tra và sửa transcript Whisper.
 
